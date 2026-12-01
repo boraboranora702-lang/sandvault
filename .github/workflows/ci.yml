@@ -1,7 +1,7 @@
-name: CI
+name: nora
 
 on:
-  push:
+  push:none. 
     branches: [main]
   pull_request:
     branches: [main]
@@ -9,8 +9,8 @@ on:
     - cron: '0 7 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: read
+:
+  con
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
